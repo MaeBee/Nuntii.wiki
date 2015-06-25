@@ -5,4 +5,4 @@
 - Post
 - PostList
 - SidebarBox
-- SidebarHint
+- [[SidebarHint|class SidebarHint]]
