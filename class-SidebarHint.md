@@ -6,3 +6,7 @@ or
 
     $mySidebarHint = new SidebarHint();
     $mySidebarHint->SetText("Hello World");
+
+An ID can be set with
+
+    $mySidebarHint->SetID("mysidebarhint");
