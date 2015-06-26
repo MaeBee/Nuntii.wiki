@@ -1,4 +1,4 @@
-# wiki
+# Wiki
 - [[Home]]
 
 # Classes
