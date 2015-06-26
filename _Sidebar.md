@@ -1,3 +1,6 @@
+# wiki
+- [[Home]]
+
 # Classes
 - Article
 - Author
